@@ -42,11 +42,23 @@ Handy checks we built for our own team and opened to everyone:
 
 ### Build on empowsec
 
-The empowsec REST API lets partners and companies provision companies, seats and users and pull reports.
-Start with the [getting started guide](https://www.empowsec.com/docs/getting-started) and
-[authentication](https://www.empowsec.com/docs/authentication).
+The empowsec REST API lets partners and companies provision companies, seats and users and pull training,
+phishing, risk and mail-security reports. Start with the [getting started guide](https://www.empowsec.com/docs/getting-started),
+[authentication](https://www.empowsec.com/docs/authentication) and the
+[OpenAPI description](https://app.empowsec.com/docs/api/openapi.yaml).
 
-Open-source API clients and integrations are on the way. Watch this organization to hear first.
+Open-source clients and integrations, MIT licensed:
+
+| Repository | What it is | Install |
+| --- | --- | --- |
+| [empowsec-python](https://github.com/empowsec/empowsec-python) | Python client for the Partner and Company API | `pip install empowsec` |
+| [empowsec-js](https://github.com/empowsec/empowsec-js) | TypeScript / JavaScript client | `npm install @empowsec/api` |
+| [empowsec-powershell](https://github.com/empowsec/empowsec-powershell) | PowerShell module for IT admins and MSPs | `Install-Module EmpowSec` |
+| [empowsec-msp-toolkit](https://github.com/empowsec/empowsec-msp-toolkit) | MSP command line tool and n8n community node | `pipx install empowsec-msp` |
+| [empowsec-directory-sync](https://github.com/empowsec/empowsec-directory-sync) | Keep users in sync with Microsoft Entra ID or Google Workspace | Docker or Python |
+| [empowsec-compliance-evidence](https://github.com/empowsec/empowsec-compliance-evidence) | Scheduled evidence exports for auditors (ISO 27001, SOC 2, NIST CSF) | Docker or Python |
+| [empowsec-siem-content](https://github.com/empowsec/empowsec-siem-content) | Parsers, detections and dashboards for Microsoft Sentinel, Splunk and Elastic | Import into your SIEM |
+| [empowsec-examples](https://github.com/empowsec/empowsec-examples) | Ready-to-run recipes: Teams/Slack summaries, new-hire onboarding, reminders | Copy and adapt |
 
 ### For MSPs and resellers
 
